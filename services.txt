@@ -1,0 +1,3 @@
+Driver 1000
+WiFi 500
+BabySeat 700
